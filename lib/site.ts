@@ -24,6 +24,16 @@ export const capabilities = [
 
 export const projects = [
   {
+    title: "Svalry",
+    eyebrow: "Private Knowledge Workspace",
+    description: "A portable home for project notes, research and decisions, with Markdown and AI conversation imports, recoverable autosaves, independent backups and a self-hostable Docker edition.",
+    role: "Product Design · Full-Stack Engineering · Data Portability · Self-Hosting",
+    tags: ["Knowledge Management", "Markdown", "React", "SQLite", "Docker", "Privacy"],
+    href: "/projects/svalry/",
+    ctaLabel: "Explore Svalry",
+    cover: "/svalry-cover.svg"
+  },
+  {
     title: "Fjordfall: The Dragon Hunt",
     ctaLabel: "View project →",
     eyebrow: "Uniplay Hackathon · Multiplayer Game",
@@ -136,3 +146,4 @@ export const leadership = [
   ["Partner & Stakeholder Alignment", "Bridge engineering, customers, researchers, executives, funders and industrial partners."],
   ["Secure AI Governance", "Make policy, accountability, evidence and recovery part of the platform architecture itself."]
 ];
+

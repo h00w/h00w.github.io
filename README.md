@@ -47,3 +47,10 @@ Repository: `h00w/h00w.github.io`
 GitHub Pages target: **https://h00w.github.io/**
 
 The deployment workflow is stored in `.github/workflows/deploy-pages.yml`.
+
+## Svalry and the public catalog
+
+- `/projects/svalry/` explains the private knowledge workspace and its self-hosted edition.
+- `/projects/catalog/` lists the 16 public repository snapshots without private repository content.
+- `public/svalry-cover.svg` is the project cover, and `lib/site.ts` adds Svalry to the homepage.
+
