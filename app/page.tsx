@@ -149,6 +149,7 @@ export default function Home() {
             <div><div className="section-index">03</div><div className="kicker">Selected Work</div></div>
             <h2 className="section-title">Production AI, secure Edge AI and governed automation.</h2>
           </div>
+          <div style={{marginBottom:24}}><Link className="btn btn-ghost" href="/projects/catalog/">View all public repositories</Link></div>
           <div className="project-grid">
             {projects.map((p:any) => <article className="project" key={p.title}>
               {p.cover ? <img className="project-cover" src={p.cover} alt={`${p.title} project cover`} /> : <div className="project-cover" />}
@@ -251,3 +252,4 @@ export default function Home() {
     </footer>
   </>;
 }
+
